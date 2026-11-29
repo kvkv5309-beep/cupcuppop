@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-25T22:05:00+08:00",
+  "updated": "2026-11-29T21:30:00+08:00",
   "reserve": {
-    "appstore": 52,
+    "appstore": 80,
     "play": 0,
-    "beta": 70
+    "beta": 71
   },
   "social": {
-    "ig": 16,
-    "fb": 32
+    "ig": 23,
+    "fb": 44
   }
 }
